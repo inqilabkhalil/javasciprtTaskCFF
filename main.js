@@ -146,6 +146,14 @@ function findNumber(arr, target) {
 
     });
 }
+
+function sumNums(arr){
+    let result = 0
+    for(let t of arr){
+        result +=t
+    }
+    return result 
+}
 function getMin(arr) {
     arr.sort((a, b) => a - b)
     return arr[0]
